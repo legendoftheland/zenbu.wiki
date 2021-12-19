@@ -1,2 +1,10 @@
 ### Welcome to the Zenbu Discord Bot wiki!
 
+# What is Zenbu?
+Zenbu is a Discord bot that, ideally, has anything useful to server members and users. Though only in its infancy, there are features planned that are very obscure or entirely non-existent amongst the available Discord bots.
+
+# Who created Zenbu?
+At the moment, the only main developer is [legendoftheland](github.com/legendoftheland). However, two others must also be credited - [AJR07](github.com/AJR07) and [wangy412](github.com/wangy412). They provided valuable help in the development of this bot, including help with the discord.js library and others used in the code.
+
+# Can I copy this code?
+At the moment, copying of code within this repository is prohibited without permission. Please seek permission from [legendoftheland](github.com/legendoftheland) before copying.
