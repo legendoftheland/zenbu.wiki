@@ -1,1 +1,0 @@
-(C) legendoftheland#6957 2021.
