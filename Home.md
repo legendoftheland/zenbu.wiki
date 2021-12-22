@@ -1,7 +1,7 @@
 # Welcome to the Zenbu Discord Bot wiki!
 
 ### Contents
-[About Zenbu](About Zenbu)\
-[Upcoming Features](Upcoming Features)
+[About Zenbu](Home/About Zenbu)\
+[Upcoming Features](Home/Upcoming Features)
 
 
