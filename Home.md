@@ -21,4 +21,4 @@ At the moment, copying of code within this repository is prohibited without perm
 /ping [Complete, Pushed]\
 /purge [Complete, Pushed]\
 /setup [WIP]\
-/verify [WIP]\
+/verify [WIP]
