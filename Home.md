@@ -12,4 +12,13 @@ At the moment, the only main developer is [legendoftheland](github.com/legendoft
 At the moment, copying of code within this repository is prohibited without permission. Please seek permission from [legendoftheland](https://github.com/legendoftheland) before copying.
 
 ## What's coming next?
-
+### List of planned commands and completion status
+/ban [Complete]
+/definition [Complete]
+/help [Complete]
+/info [Partially Complete]
+/kick [Complete]
+/ping [Complete, Pushed]
+/purge [Complete, Pushed]
+/setup [WIP]
+/verify [WIP]
