@@ -13,12 +13,12 @@ At the moment, copying of code within this repository is prohibited without perm
 
 ## What's coming next?
 ### List of planned commands and completion status
-/ban [Complete]
-/definition [Complete]
-/help [Complete]
-/info [Partially Complete]
-/kick [Complete]
-/ping [Complete, Pushed]
-/purge [Complete, Pushed]
-/setup [WIP]
-/verify [WIP]
+/ban [Complete]\
+/definition [Complete]\
+/help [Complete]\
+/info [Partially Complete]\
+/kick [Complete]\
+/ping [Complete, Pushed]\
+/purge [Complete, Pushed]\
+/setup [WIP]\
+/verify [WIP]\
